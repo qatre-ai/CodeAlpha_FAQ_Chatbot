@@ -110,8 +110,8 @@ python -m spacy download en_core_web_sm
 The `.env` file is already included in the `backend/` directory with the following configuration:
 
 ```env
-API_KEY=sk-J6sia8AZgw0UBfrYvMFhxIlQJAMMEUlyF9HJOtcKhxfOdD1f
-BASE_URL=https://api.gapgpt.app/v1
+API_KEY=
+BASE_URL=
 MODEL=chatgpt-4o
 SIMILARITY_THRESHOLD=0.60
 HOST=0.0.0.0
